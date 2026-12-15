@@ -1,0 +1,6 @@
+{
+  "name": "Jèhman",
+  "description": "Gestion des finances personnelles multi-devises (EUR, USD, XAF) : revenus, dépenses, budgets, épargne et export comptable PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
